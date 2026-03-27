@@ -1,0 +1,3 @@
+# SR5 2050
+
+This repository contains rules and lists to run Shadowrun 5th Edition in the year 2050. All content shall be in german (Switzerland). The content is based on the core rulebook and various sourcebooks, but adapted to fit the setting of 2050. The content is organized into different files and folders, each covering a specific aspect of the game, such as character creation, combat, magic, etc. The content is intended to provide a comprehensive and immersive experience for players and game masters alike.
